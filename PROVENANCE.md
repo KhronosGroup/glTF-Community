@@ -22,7 +22,8 @@ is kept. This follows the Khronos AI provenance recommendations.
 
 | Tool | Model | Period | Used for |
 |---|---|---|---|
-| Claude Code 2.1.325 | claude-opus-5-5 | 2026-11-16 – | Drafting and editing repository documentation |
+| Claude Code 2.1.325 | claude-opus-5-5 | 2026-11-16 | Drafting and editing repository documentation |
+| Claude Code 2.1.341 | claude-opus-5-5 | 2026-12-11 – | Checking prefix registrations; repository maintenance |
 
 ## Sessions
 
@@ -33,6 +34,7 @@ The full transcripts are the primary record. Each is a Claude Code JSONL file
 |---|---|---|---|---|
 | `edaffa5f-f7cc-42d9-a0e0-cd6e4d83560b` | 2026-11-16 | Excluded sample assets from the repository; limited license storage to in-file headers and `REUSE.toml`; created this file; set default and vendor ownership in `REUSE.toml`; reordered `README.md` | Archived privately by Khronos | — |
 | `a87c2d12-b76c-4590-a512-678752ec7237` | 2026-11-16 | Continuation of the session above under a new ID: reordered `README.md` | Archived privately by Khronos | — |
+| `e33634f4-e03a-4cf0-933f-893e15ddf8fc` | 2026-12-11 | Checked the files that refer to prefixes after the MPEG prefix was registered; removed the duplicate `vendors/Adobe.txt` | Archived privately by Khronos | — |
 
 **Redaction:** None needed.
 
@@ -66,6 +68,7 @@ it, and what the AI proposed that was changed or rejected.
 | 2026-11-16 | Default for files without their own notice: CC-BY-4.0, copyright 2026 The Khronos Group Inc. Godot Foundation's notice applies only to files in `extensions/GODOT`. Each `vendors/*.txt` prefix file is owned by the organization it names, except `PREFIX_TEMPLATE.txt`, which is owned by Khronos under the default license. | Leonard Daly | — (`REUSE.toml` previously named Godot Foundation in its own header) |
 | 2026-11-16 | In `README.md`, put Overview first and remove the Scope section, moving its statement into Overview. | Leonard Daly | — |
 | 2026-11-16 | Give the transcript archive location in this public file as "Archived privately by Khronos", without naming the private archive. | Leonard Daly | Proposed by Claude |
+| 2026-12-11 | Remove `vendors/Adobe.txt`, which duplicates `vendors/ADOBE.txt`; the filename must match the prefix exactly, and the two names clash on case-insensitive file systems. | Leonard Daly | Proposed by Claude |
 
 ## Commits
 
