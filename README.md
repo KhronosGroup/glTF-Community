@@ -51,8 +51,10 @@ are being moved here by their owners. The transition period ends 31 December
 2026; this date may be extended. See
 [Migrating an existing extension](./vendors/README.md#migrating-an-existing-extension-from-khronosgroupgltf).
 
-Prefixes registered in KhronosGroup/glTF remain reserved for their current
-holders; see [vendors/LEGACY_PREFIXES.md](./vendors/LEGACY_PREFIXES.md).
+Prefixes registered in this repository are listed in
+[vendors/PREFIXES.md](./vendors/PREFIXES.md). Prefixes registered in
+KhronosGroup/glTF remain reserved for their current holders; see
+[vendors/LEGACY_PREFIXES.md](./vendors/LEGACY_PREFIXES.md).
 
 ## Extensions
 
