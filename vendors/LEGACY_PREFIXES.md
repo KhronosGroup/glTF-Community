@@ -17,6 +17,8 @@ reserved for the organization that registered them.
 - A new prefix request must not match any prefix in this list.
 - Once a prefix is registered in glTF-Community, its `PREFIX.txt` file in
   this folder is authoritative and the entry below is kept for reference only.
+  Prefixes registered in glTF-Community are listed in
+  [PREFIXES.md](./PREFIXES.md).
 
 The table is a copy of the KhronosGroup/glTF prefix table. It is not
 updated except to correct errors.

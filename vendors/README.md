@@ -39,7 +39,8 @@ All extension folders and extension names must begin with your prefix.
 ### Prefix naming rules
 
 - All capital letters (e.g., `ACME`)
-- Must not conflict with any prefix already registered in this folder
+- Must not conflict with any prefix already registered in this folder (listed
+  in [PREFIXES.md](./PREFIXES.md)), in any combination of upper and lower case
 - Must not conflict with any prefix in the
   [reserved legacy prefix list](./LEGACY_PREFIXES.md), unless you are the
   organization that holds that prefix (see
@@ -77,7 +78,9 @@ All extension folders and extension names must begin with your prefix.
 3. Place the completed file in the vendors folder as `PREFIX.txt`.
 
 4. Open a PR containing only this file. Do not include any extensions in a
-   prefix registration PR.
+   prefix registration PR, and do not edit [PREFIXES.md](./PREFIXES.md): CI
+   checks your file, and the table of registered prefixes is regenerated
+   after your PR is merged.
 
 5. If this is your first PR to this repository, complete the CLA
    signing when the automated request is generated.
@@ -289,7 +292,7 @@ extension. Those remain in KhronosGroup/glTF.
 - [ ] Copy `PREFIX_TEMPLATE.txt` from the vendors folder and rename to
       `YOURPREFIX.txt`
 - [ ] Fill in `SPDX-FileCopyrightText`, `Prefix`, `Owner`, and `Contact` fields
-- [ ] Prefix is not registered here and is not in
+- [ ] Prefix is not in [PREFIXES.md](./PREFIXES.md) and is not in
       [LEGACY_PREFIXES.md](./LEGACY_PREFIXES.md) (or you are its legacy holder,
       and the PR description links to the original request)
 - [ ] Open a PR with only this file

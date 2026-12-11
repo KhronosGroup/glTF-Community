@@ -26,7 +26,8 @@ request. The CLA must be completed before that PR can be merged.
 Before submitting an extension, your organization must have a registered vendor
 prefix. For full instructions on registering a prefix, submitting extensions,
 and migrating extensions from KhronosGroup/glTF, see
-[vendors/README.md](./vendors/README.md). Prefixes registered in
+[vendors/README.md](./vendors/README.md). Registered prefixes are listed in
+[vendors/PREFIXES.md](./vendors/PREFIXES.md). Prefixes registered in
 KhronosGroup/glTF are reserved for their current holders; see
 [vendors/LEGACY_PREFIXES.md](./vendors/LEGACY_PREFIXES.md).
 

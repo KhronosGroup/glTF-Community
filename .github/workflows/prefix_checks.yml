@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: The Khronos Group Inc.
+# SPDX-License-Identifier: Apache-2.0
+
+# Checks vendor prefix registrations (vendors/*.txt) on every pull request and
+# on main. The table of registered prefixes, vendors/PREFIXES.md, is not built
+# here: the "Prefix Table" workflow (prefix_table.yml) builds it after merge,
+# so that pull requests open at the same time never conflict over it.
+#
+# Two registrations that clash only after both are merged (for example
+# ACME.txt in one PR and Acme.txt in another) are caught only if this check
+# runs against the latest main before merging. Turn on, in the repository
+# settings for main, either "Require branches to be up to date before
+# merging" or a merge queue, and make "Prefix registrations" a required
+# status check.
+
+name: Prefix Checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  prefix-checks:
+    name: Prefix registrations
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Check registration files
+        run: python3 .github/workflows/prefix_table.py --check
+
+      # For a pull request, HEAD is the merge of the PR into main, and HEAD^1 is
+      # main, so this diff is exactly what the PR changes.
+      - name: Check that vendors/PREFIXES.md is not edited in the pull request
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          changed="$(git diff --name-only HEAD^1 HEAD)"
+          if echo "$changed" | grep -qx 'vendors/PREFIXES.md' \
+             && ! echo "$changed" | grep -qx '.github/workflows/prefix_table.py' \
+             && [ "$HEAD_REF" != "automation/prefix-table" ]; then
+            echo "::error file=vendors/PREFIXES.md::vendors/PREFIXES.md is generated after merge. Remove it from this pull request; only add or change your vendors/PREFIX.txt file."
+            exit 1
+          fi
+
+      - name: Show the table after this pull request
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --name-only HEAD^1 HEAD | grep -q '^vendors/.*\.txt$'; then
+            {
+              echo "### vendors/PREFIXES.md after this pull request is merged"
+              echo
+              echo "Generated after merge by the Prefix Table workflow. Shown here for review only."
+              echo
+              python3 .github/workflows/prefix_table.py --print | grep '^|'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
