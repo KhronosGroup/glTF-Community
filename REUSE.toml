@@ -28,3 +28,22 @@ path = "vendors/PREFIX_TEMPLATE.txt"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 The Khronos Group Inc."
 SPDX-License-Identifier = "CC-BY-4.0"
+
+# MPEG Scene Description extensions, ISO/IEC 23090-14 first edition. The
+# Markdown specifications carry their own SPDX header; this entry covers the
+# JSON schemas, which cannot carry a comment.
+[[annotations]]
+path = [
+    "extensions/MPEG/MPEG_accessor_timed/**",
+    "extensions/MPEG/MPEG_animation_timing/**",
+    "extensions/MPEG/MPEG_audio_spatial/**",
+    "extensions/MPEG/MPEG_buffer_circular/**",
+    "extensions/MPEG/MPEG_media/**",
+    "extensions/MPEG/MPEG_mesh_linking/**",
+    "extensions/MPEG/MPEG_scene_dynamic/**",
+    "extensions/MPEG/MPEG_texture_video/**",
+    "extensions/MPEG/MPEG_viewport_recommended/**",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2022 ISO/IEC"
+SPDX-License-Identifier = "LicenseRef-ISO-IEC-23090-14"
