@@ -1,0 +1,19 @@
+ISO/IEC copyright and licensing terms: MPEG Scene Description glTF extensions
+
+Files identified with "LicenseRef-ISO-IEC-23090-14" belong to MPEG vendor
+extensions to glTF 2.0 that are specified in ISO/IEC 23090-14, Information
+technology - Coded representation of immersive media - Part 14: Scene
+description. The copyright holder is ISO/IEC.
+
+The applicable terms are those stated in each extension (copyright year as
+given there; text re-wrapped):
+
+  Copyright ISO/IEC
+
+  The use of the "MPEG scene description extensions" is subject to the
+  license as accessible here: https://standards.iso.org/ and is subject to
+  the IPR policy as accessible here:
+  https://www.iso.org/iso-standards-and-patents.html.
+
+This file identifies those terms for REUSE/SPDX purposes only. It grants no
+rights beyond the terms referenced above.
