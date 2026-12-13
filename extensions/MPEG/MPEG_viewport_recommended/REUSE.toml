@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2022 ISO/IEC
+# SPDX-License-Identifier: LicenseRef-ISO-IEC-23090-14
+
+# REUSE annotations for the MPEG extension MPEG_viewport_recommended (ISO/IEC 23090-14).
+# Paths are relative to this directory, so the extension directory is
+# self-contained. The Markdown specification carries its own SPDX header;
+# this entry covers every other file of the extension, in particular the
+# JSON schemas, which cannot carry a comment.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2022 ISO/IEC"
+SPDX-License-Identifier = "LicenseRef-ISO-IEC-23090-14"
