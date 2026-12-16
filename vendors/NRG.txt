@@ -1,0 +1,4 @@
+SPDX-FileCopyrightText: NOT REAL GAMES
+Prefix: NRG
+Owner: NOT REAL GAMES
+Contact: https://github.com/NOT-REAL-GAMES
